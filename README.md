@@ -312,3 +312,5 @@ Built with FastAPI, React, XGBoost, and modern web technologies.
 **Status:** Production-ready demo  
 **Last Updated:** February 2026  
 **Version:** 2.0.0
+#   A I - b a s e d - E n e r g y - W a s t e - D e t e c t i o n  
+ 
