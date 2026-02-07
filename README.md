@@ -1,186 +1,200 @@
-# AI-Based Energy Waste Detection System
+⚡ AI-Based Energy Waste Detection System
 
 A production-ready full-stack application for intelligent energy waste detection using ML-powered reasoning, occupancy awareness, and cost-based recommendations.
 
-## 🎯 Overview
+🎯 Overview
 
-This system combines machine learning with explainable AI to detect invisible energy waste in buildings. Unlike traditional monitoring tools, it provides transparent reasoning chains, actionable recommendations, and ROI calculations for every waste detection.
+The AI-Based Energy Waste Detection System combines machine learning with explainable AI to detect invisible energy waste in buildings.
 
-**Key Capabilities:**
-- 🔍 Detects 4 types of energy waste (phantom load, post-occupancy, inefficient usage)
-- 💡 Explainable AI with transparent reasoning chains
-- 💰 Automatic cost impact calculations (daily/monthly/annual)
-- 📊 Building-level aggregation and pattern analysis
-- 🎯 Actionable recommendations with ROI estimates
-- 🔄 Data source agnostic (smart meters, IoT sensors, BMS systems)
+Unlike traditional energy monitoring tools, this system:
 
-## 📁 Project Structure
+Explains why energy waste is happening
 
-```
+Quantifies cost impact
+
+Provides actionable recommendations with ROI
+
+✨ Key Capabilities
+
+🔍 Detects 4 types of energy waste
+
+Phantom load
+
+Post-occupancy waste
+
+Inefficient usage
+
+Normal operation
+
+💡 Explainable AI with transparent reasoning chains
+
+💰 Automatic cost calculations (daily / monthly / annual)
+
+📊 Building-level aggregation & pattern analysis
+
+🎯 Actionable recommendations with ROI estimates
+
+🔄 Data-source agnostic
+
+Smart meters
+
+IoT sensors
+
+BMS systems
+
+CSV uploads
+
+📁 Project Structure
 energy_waste_demo/
-├── Backend (Python/FastAPI)
-│   ├── app.py                              # Main API server
-│   ├── energy_waste_reasoning.py           # Waste detection reasoning engine
-│   ├── ai_energy_analyst.py                # AI-powered energy analysis
-│   ├── alert_recommendation_system.py      # Alert generation & recommendations
-│   ├── data_ingestion_agent.py             # Data validation & normalization
-│   ├── pattern_analysis_agent.py           # Pattern detection
-│   ├── learning_adaptation_agent.py        # Adaptive learning system
-│   └── requirements.txt                    # Python dependencies
 │
-├── Frontend (React/TypeScript/Vite)
+├── Backend (Python / FastAPI)
+│   ├── app.py                         # Main API server
+│   ├── energy_waste_reasoning.py      # Waste detection reasoning engine
+│   ├── ai_energy_analyst.py           # AI-powered energy analysis
+│   ├── alert_recommendation_system.py # Alerts & recommendations
+│   ├── data_ingestion_agent.py        # Data validation & normalization
+│   ├── pattern_analysis_agent.py      # Pattern detection
+│   ├── learning_adaptation_agent.py   # Adaptive learning system
+│   └── requirements.txt               # Python dependencies
+│
+├── Frontend (React / TypeScript / Vite)
 │   ├── src/
 │   │   ├── pages/
-│   │   │   ├── Dashboard.tsx               # Main insights dashboard
-│   │   │   ├── Analysis.tsx                # Waste analysis interface
-│   │   │   ├── DataUpload.tsx              # CSV data upload
-│   │   │   ├── Predictor.tsx               # Single prediction form
-│   │   │   ├── About.tsx                   # Project information
-│   │   │   └── Documentation.tsx           # API documentation
+│   │   │   ├── Dashboard.tsx
+│   │   │   ├── Analysis.tsx
+│   │   │   ├── DataUpload.tsx
+│   │   │   ├── Predictor.tsx
+│   │   │   ├── About.tsx
+│   │   │   └── Documentation.tsx
 │   │   ├── components/
-│   │   │   ├── Navbar.tsx                  # Navigation bar
-│   │   │   ├── Footer.tsx                  # Footer component
-│   │   │   └── PredictionForm.tsx          # Prediction form
-│   │   ├── styles/                         # CSS styling
-│   │   ├── App.tsx                         # Main app component
-│   │   └── main.tsx                        # Entry point
+│   │   │   ├── Navbar.tsx
+│   │   │   ├── Footer.tsx
+│   │   │   └── PredictionForm.tsx
+│   │   ├── styles/
+│   │   ├── App.tsx
+│   │   └── main.tsx
 │   ├── package.json
 │   └── vite.config.ts
 │
 ├── Data & Models
 │   ├── models/
-│   │   ├── xgb_energy_model.pkl            # Trained XGBoost model
-│   │   ├── label_encoders.pkl              # Category encoders
-│   │   └── feature_names.pkl               # Feature metadata
-│   ├── appliances_consolidated.db          # SQLite database (213M records)
-│   └── appliances_sample_100k.csv          # Sample data
+│   │   ├── xgb_energy_model.pkl
+│   │   ├── label_encoders.pkl
+│   │   └── feature_names.pkl
+│   ├── appliances_consolidated.db     # SQLite DB (213M records)
+│   └── appliances_sample_100k.csv
 │
 ├── Scripts (Optional)
 │   └── scripts/
-│       ├── train_xgb_model.py              # Model training
-│       └── train_and_save_model.py         # Alternative training script
+│       ├── train_xgb_model.py
+│       └── train_and_save_model.py
 │
-└── Documentation
-    ├── README.md                           # This file
-    └── API_REFERENCE.md                    # API documentation
-```
+├── Documentation
+│   ├── README.md
+│   └── API_REFERENCE.md
 
-## ⚡ Quick Start
+⚡ Quick Start
+Prerequisites
 
-### Prerequisites
-- Python 3.11+
-- Node.js 18+
-- Git
+Python 3.11+
 
-### 1. Clone Repository
-```bash
+Node.js 18+
+
+Git
+
+1️⃣ Clone the Repository
 git clone <repository-url>
 cd energy_waste_demo
-```
 
-### 2. Backend Setup
-```bash
-# Install Python dependencies
+2️⃣ Backend Setup
 pip install -r requirements.txt
-
-# Start FastAPI server (http://localhost:8000)
 python app.py
-```
 
-### 3. Frontend Setup (New Terminal)
-```bash
+
+Backend API → http://localhost:8000
+
+Swagger Docs → http://localhost:8000/docs
+
+3️⃣ Frontend Setup
 cd frontend
-
-# Install dependencies
 npm install
-
-# Start development server (http://localhost:5173)
 npm run dev
-```
 
-### 4. Access Application
-- **Frontend UI:** http://localhost:5173
-- **Backend API:** http://localhost:8000
-- **API Docs:** http://localhost:8000/docs
 
-## 🔌 API Endpoints
+Frontend UI → http://localhost:5173
 
-### Core Endpoints
-
-**Health Check**
-```bash
+🔌 API Endpoints
+Health Check
 GET /health
-```
 
-**Single Prediction**
-```bash
+Single Prediction
 POST /predict
+
 {
   "appliance_id": "fridge_207",
   "appliance_category": "kitchen",
   "hour": 14,
-  "power_max": 1500.0,
-  ...
+  "power_max": 1500.0
 }
-```
 
-**Waste Analysis**
-```bash
+Waste Analysis
 POST /analyze-waste
+
 {
-  "power_w": 1050.0,
+  "power_w": 1050,
   "occupancy_status": "unoccupied",
   "hour": 22,
   "season": "summer"
 }
-```
 
-**Building-Level Analysis**
-```bash
+Building-Level Analysis
 POST /analyze-building
+
 {
   "analyses": [
-    {"power_w": 1050, "occupancy_status": "occupied", ...},
-    {"power_w": 2200, "occupancy_status": "unoccupied", ...}
+    { "power_w": 1050, "occupancy_status": "occupied" },
+    { "power_w": 2200, "occupancy_status": "unoccupied" }
   ]
 }
-```
 
-**Batch Prediction**
-```bash
+Batch Prediction
 POST /predict/batch
-{
-  "predictions": [...]
-}
-```
 
-**CSV Data Upload**
-```bash
+CSV Upload
 POST /upload-csv
 Content-Type: multipart/form-data
-```
 
-See [API_REFERENCE.md](API_REFERENCE.md) for complete documentation.
 
-## 🤖 AI Reasoning Engine
+📘 See API_REFERENCE.md for full documentation.
 
-### Waste Detection Types
+🤖 AI Reasoning Engine
+Waste Detection Types
 
-1. **Phantom Load** - Devices consuming power while powered off
-2. **Post-Occupancy Waste** - Appliances running after people leave
-3. **Inefficient Usage** - Suboptimal settings or misuse
-4. **Normal Operation** - No waste detected
+Phantom Load
+Devices consuming power when switched off
 
-### Key Features
+Post-Occupancy Waste
+Appliances running after occupants leave
 
-✅ **Explainable AI** - Transparent reasoning chains for every detection  
-✅ **Cost-Aware** - Automatic daily/monthly/annual cost calculations  
-✅ **Actionable** - Specific recommendations with ROI estimates  
-✅ **Risk Scoring** - Low/Medium/High/Critical severity levels  
-✅ **Pattern Learning** - Adapts to building-specific usage patterns  
+Inefficient Usage
+Suboptimal configurations or misuse
 
-### Example Response
-```json
+Normal Operation
+No waste detected
+
+Key Features
+
+✅ Explainable reasoning chains
+
+✅ Cost-aware predictions
+
+✅ ROI-based recommendations
+
+✅ Risk scoring (Low → Critical)
+
+✅ Adaptive learning per building
+
+Example Response
 {
   "waste_type": "phantom_load",
   "risk_level": "high",
@@ -200,117 +214,115 @@ See [API_REFERENCE.md](API_REFERENCE.md) for complete documentation.
     "Enable sleep mode"
   ]
 }
-```
 
-## 📊 Model Details
+📊 Model Details
 
-**Algorithm:** XGBoost Regression  
-**Performance:** R² ~0.75-0.85, RMSE ~50-100W  
-**Features:** 12 engineered features (temporal, categorical, statistical)  
-**Training Data:** 100K samples from 42 appliances  
-**Inference Time:** <50ms per prediction  
+Algorithm: XGBoost Regression
 
-## 🚀 Deployment
+Performance:
 
-### Local Development
-```bash
+R² ≈ 0.75–0.85
+
+RMSE ≈ 50–100W
+
+Features: 12 engineered features
+
+Training Data: 100K samples from 42 appliances
+
+Inference Time: < 50 ms
+
+🚀 Deployment
+Local
 python app.py
-```
 
-### Production (Gunicorn)
-```bash
+Production (Gunicorn)
 pip install gunicorn
 gunicorn app:app -w 4 -b 0.0.0.0:8000
-```
 
-### Docker
-```dockerfile
+Docker
 FROM python:3.11
 WORKDIR /app
 COPY requirements.txt .
 RUN pip install -r requirements.txt
 COPY . .
 CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000"]
-```
 
-### Cloud Deployment
-- AWS Lambda / EC2
-- Google Cloud Run
-- Azure Container Instances
-- Heroku / Railway
+Cloud Platforms
 
-## 🔧 Configuration
+AWS (EC2 / Lambda)
 
-**Backend:** Edit `app.py` for API settings  
-**Frontend:** Edit `frontend/src/constants.tsx` for API URL  
-**Model:** Retrain using `scripts/train_xgb_model.py`  
+Google Cloud Run
 
-## 📈 Performance
+Azure Container Instances
 
-- **API Throughput:** 20+ predictions/second
-- **Concurrent Requests:** 100+ connections
-- **Database:** 213M records, optimized queries
-- **Model Size:** ~5-10 MB
+Railway / Heroku
 
-## 🛠️ Development
+🔧 Configuration
 
-### Backend Development
-```bash
-# Install dev dependencies
+Backend: app.py
+
+Frontend API URL: frontend/src/constants.tsx
+
+Model Retraining: scripts/train_xgb_model.py
+
+📈 Performance
+
+🚀 20+ predictions/sec
+
+🔁 100+ concurrent requests
+
+🗄️ 213M database records (optimized)
+
+📦 Model size: ~5–10 MB
+
+🛠️ Development
+Backend
 pip install pytest pytest-cov black flake8
-
-# Run tests
 pytest
-
-# Format code
 black .
-
-# Lint
 flake8 .
-```
 
-### Frontend Development
-```bash
-cd frontend
-
-# Development server with hot reload
+Frontend
 npm run dev
-
-# Build for production
 npm run build
-
-# Preview production build
 npm run preview
-```
 
-## 📚 Documentation
+📚 Documentation
 
-- **API Reference:** [API_REFERENCE.md](API_REFERENCE.md)
-- **Frontend Guide:** [frontend/README.md](frontend/README.md)
-- **Swagger UI:** http://localhost:8000/docs (when server running)
+📘 API Reference → API_REFERENCE.md
 
-## 🤝 Contributing
+📕 Frontend Guide → frontend/README.md
 
-This is a demonstration project. For production use:
-1. Add authentication/authorization
-2. Implement rate limiting
-3. Set up monitoring (Prometheus/Grafana)
-4. Add comprehensive logging
-5. Implement model versioning
-6. Set up CI/CD pipeline
+🧪 Swagger UI → http://localhost:8000/docs
 
-## 📄 License
+🤝 Contributing & Production Notes
 
-MIT License - See LICENSE file for details
+For real-world deployment:
 
-## 🎓 Credits
+Add authentication & authorization
 
-Built with FastAPI, React, XGBoost, and modern web technologies.
+Implement rate limiting
 
----
+Enable monitoring (Prometheus / Grafana)
 
-**Status:** Production-ready demo  
-**Last Updated:** February 2026  
-**Version:** 2.0.0
-#   A I - b a s e d - E n e r g y - W a s t e - D e t e c t i o n  
- 
+Add centralized logging
+
+Enable model versioning
+
+Set up CI/CD pipeline
+
+📄 License
+
+MIT License — see LICENSE
+
+🎓 Credits
+
+Built using FastAPI, React, XGBoost, and modern web technologies.
+
+📌 Project Status
+
+Status: Production-ready demo
+
+Version: 2.0.0
+
+Last Updated: February 2026
