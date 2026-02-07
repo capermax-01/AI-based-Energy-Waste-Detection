@@ -1,15 +1,14 @@
-# Database files (too large)
-*.db
-*.sqlite
+# ============================================================================
+# Python
+# ============================================================================
 
-# Archive folders
-archive/
-
-# Python cache
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
+
+# Distribution / packaging
 .Python
 build/
 develop-eggs/
@@ -23,51 +22,264 @@ parts/
 sdist/
 var/
 wheels/
+pip-wheel-metadata/
+share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+MANIFEST
 
 # Virtual environments
 venv/
 ENV/
 env/
-.venv
+.venv/
+.virtualenv/
 
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# ============================================================================
 # Node.js & Frontend
+# ============================================================================
+
+# Dependencies
 node_modules/
 frontend/node_modules/
-frontend/.env.local
+fronnte/node_modules/
+jspm_packages/
+
+# Build outputs
 frontend/dist/
-frontend/.vite
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Large data files
-*.csv
-*.xlsx
-
-# Model cache
-.pytest_cache/
-.cache/
+frontend/build/
+frontend/.vite/
+*.tsbuildinfo
 
 # Environment files
 .env
 .env.local
-.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+frontend/.env.local
 
-# Cache
-.cache/
-.pytest_cache/
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
 
-# Model files (optional - uncomment if you want to version control)
+# ============================================================================
+# Database & Data Files
+# ============================================================================
+
+# Database files (too large for git)
+*.db
+*.sqlite
+*.sqlite3
+
+# Large data files
+*.csv
+*.xlsx
+*.xls
+*.json.gz
+*.parquet
+
+# Archive folders
+archive/
+data_archive/
+old_data/
+
+# Keep sample data (exceptions)
+!appliances_sample_100k.csv
+!*sample*.csv
+
+# ============================================================================
+# Machine Learning Models
+# ============================================================================
+
+# Model files (optional - uncomment to exclude from git)
 # models/*.pkl
 # models/*.joblib
+# models/*.h5
+# models/*.pt
+# models/*.pth
+
+# Model training outputs
+training_logs/
+tensorboard_logs/
+mlruns/
+wandb/
+
+# ============================================================================
+# Temporary Documentation (AI-generated)
+# ============================================================================
+
+# STITCH AI artifacts
+STITCH_*.md
+STITCH_*.txt
+STITCH_AI_*.md
+STITCH_AI_*.txt
+
+# Implementation notes
+IMPLEMENTATION_*.md
+IMPLEMENTATION_*.txt
+
+# Professional/Complete markers
+PROFESSIONAL_*.md
+*_COMPLETE.md
+*_SUMMARY.md
+*_GUIDE.md
+
+# Cleanup guides
+PROJECT_CLEANUP*.md
+CLEANUP_*.md
+
+# Temporary notes
+TEMP_*.md
+TODO_*.md
+NOTES_*.md
+
+# ============================================================================
+# IDE & Editor
+# ============================================================================
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================================================
+# Operating System
+# ============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash-*
+
+# ============================================================================
+# Build Artifacts & Logs
+# ============================================================================
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Build artifacts
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Compiled files
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# ============================================================================
+# Security & Secrets
+# ============================================================================
+
+# API keys and secrets
+.env
+.env.local
+.env.*.local
+secrets.json
+credentials.json
+*.pem
+*.key
+*.cert
+
+# ============================================================================
+# Project-Specific
+# ============================================================================
+
+# Duplicate frontends
+fronnte/
+
+# Old implementations
+*_old.py
+*_backup.py
+*_deprecated.py
+
+# Test outputs
+test_results/
+test_output/
+*.test.log
+
+# ============================================================================
+# Keep These Files (Exceptions)
+# ============================================================================
+
+# Keep essential documentation
+!README.md
+!API_REFERENCE.md
+!LICENSE
+!CHANGELOG.md
+
+# Keep configuration
+!requirements.txt
+!package.json
+!package-lock.json
+!.gitignore
+!.python-version
+
+# Keep sample data
+!appliances_sample_100k.csv
+
+# Keep model metadata
+!models/*.json
+!models/*.txt
